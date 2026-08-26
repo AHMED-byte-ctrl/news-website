@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Daily Wire Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="masthead">
+    <div class="masthead-inner">
+        <div class="masthead-title">
+            <span class="masthead-mark">WD</span>
+            <div>
+                <h1>The Daily Wire Desk</h1>
+                <p class="masthead-tag">Live dispatches, pulled straight from the wire</p>
+            </div>
+        </div>
+        <div class="masthead-meta">
+            <span id="live-clock">--:--:--</span>
+            <span id="live-date">—</span>
+        </div>
+    </div>
+</header>
+
+<div class="ticker-bar" aria-label="Latest headlines ticker">
+    <span class="ticker-label">ON THE WIRE</span>
+    <div class="ticker-track-wrap">
+        <div class="ticker-track" id="ticker-track">
+            <span class="ticker-item">Loading the latest headlines…</span>
+        </div>
+    </div>
+</div>
+
+<nav class="desk-nav" aria-label="News desks">
+    <button class="desk-btn active" data-category="general">General Desk</button>
+    <button class="desk-btn" data-category="business">Business Desk</button>
+    <button class="desk-btn" data-category="technology">Tech Desk</button>
+    <button class="desk-btn" data-category="sports">Sports Desk</button>
+    <button class="desk-btn" data-category="health">Health Desk</button>
+    <button class="desk-btn" data-category="entertainment">Culture Desk</button>
+</nav>
+
+<main class="container">
+
+    <div id="status-banner" class="status-banner" hidden></div>
+
+    <section id="featured-wrap" class="featured-wrap" hidden>
+        <article class="featured-story" id="featured-story"></article>
+        <aside class="side-list" id="side-list"></aside>
+    </section>
+
+    <section class="story-grid" id="story-grid"></section>
+
+    <div id="empty-state" class="empty-state" hidden>
+        <p>No dispatches found for this desk right now.</p>
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    <p>Project 5 &mdash; Dynamic News Website &middot; Headlines served via a public News API</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
