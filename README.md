@@ -13,7 +13,7 @@ HTML5, CSS3, JavaScript, Fetch API, REST API, Public News API (NewsAPI.org)
 ## Project Structure
 
 ```
-news-app/
+news-website/
 ├── css/
 │   └── style.css
 ├── js/
@@ -49,3 +49,8 @@ news-app/
 ## Note on NewsAPI's free tier
 
 The free "Developer" plan is meant for local development and testing — it works from `localhost` but blocks requests from a live, publicly deployed domain (i.e. it won't work once pushed to GitHub Pages or a production URL).
+
+## Screenshot:
+
+<img width="1901" height="866" alt="news-website" src="https://github.com/user-attachments/assets/f501ccbb-86be-4c17-9ff8-965e18006330" />
+
